@@ -28,7 +28,7 @@
         <dependency>
             <groupId>dev.waterdog.waterdogpe</groupId>
             <artifactId>waterdog</artifactId>
-            <version>2.0.4-SNAPSHOT</version>
+            <version>2.0.4-20261205.100351-160</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
